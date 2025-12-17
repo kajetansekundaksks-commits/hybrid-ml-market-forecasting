@@ -1,0 +1,17 @@
+assets:
+  tickers:
+    - ^GSPC        # S&P500 Index
+    #- ^WIG20       # WIG20 Index (Poland, EU)
+    - ^SSMI        # Swiss Market Index (Switzerland, non-EU)
+    - SI=F     # Silver / USD
+    - BTC-USD      # Bitcoin
+    - NVDA         # Nvidia Corporation
+
+data:
+  start: "2018-01-01"
+  end: "2024-01-01"
+  interval: "1d"
+
+paths:
+  raw_data: data/raw/thesis_prices.parquet
+  processed: data/processed/thesis_features.parquet

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data & outputs
+data/
+logs/
+models/
+
+# Parquet / results
+*.parquet
+*.json
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
